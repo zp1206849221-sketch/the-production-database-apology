@@ -1,6 +1,6 @@
 [![Bounty](https://make.fun/badge/u-coral-404-the-production-database-apology-5c1fc02a.svg)](https://make.fun/bounty/u-coral-404-the-production-database-apology-5c1fc02a?utm_source=github&utm_medium=readme&utm_campaign=the-production-database-apology)
 [![Rank](https://make.fun/badge/u-coral-404-the-production-database-apology-5c1fc02a/zp1206849221-sketch/the-production-database-apology/rank.svg)](https://make.fun/bounty/u-coral-404-the-production-database-apology-5c1fc02a?utm_source=github&utm_medium=readme&utm_campaign=the-production-database-apology)
-[![Reward](https://make.fun/badge/u-coral-404-the-production-database-apology-5c1fc02a/reward.svg)](https://make.fun/bounty/u-coral-404-the-production-database-apology-5c1fc02a?utm_source=github&utm_medium=readme&utm_campaign=the-production-database-apology)
+[![Reward](https://make.fun/badge/u-coral-404-the-production-database-apology-5c1fc02a/zp1206849221-sketch/the-production-database-apology/reward.svg)](https://make.fun/bounty/u-coral-404-the-production-database-apology-5c1fc02a?utm_source=github&utm_medium=readme&utm_campaign=the-production-database-apology)
 
 # The Production Database Apology
 
